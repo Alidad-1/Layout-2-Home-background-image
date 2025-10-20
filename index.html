@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .head {
+        border-bottom: 5px solid #0872d5;
+        width: 100%;
+        background-color: #bad9f6;
+
+    }
+
+    .logo {
+        text-align: center;
+        width: 10%;
+        margin: auto;
+        vertical-align: middle;
+        display: inline-block;
+    }
+
+    .right-side {
+        width: 85%;
+        vertical-align: middle;
+        display: inline-block;
+
+        text-align: right;
+
+    }
+
+
+
+    .right-side ul li {
+        display: inline-block;
+        list-style: none;
+        padding: 10px;
+
+    }
+
+    .right-side ul li a {
+        padding: 15px;
+        text-decoration: none;
+        color: rgb(81, 79, 79);
+        padding: 10px 15px;
+    }
+
+    .right-side ul li a:hover {
+
+        color: white;
+        background-color: rgb(81, 79, 79);
+        border: 2px solid #bad9f6;
+        border-radius: 30px;
+    }
+
+    .btn {
+        border: 2px solid #0872d5;
+        color: #0872d5;
+
+        border-radius: 30px;
+    }
+    .hero{
+
+        width: 100%;
+        height: 700px;
+        background-image: url(./cat.png);
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        background-position: center;
+        text-align: center;
+        vertical-align: middle;
+        line-height: 700px;
+
+        
+    }
+    .another{
+
+        display: inline-block;
+        vertical-align: middle;
+        line-height: normal;
+    }
+    .another h1{
+      font-size:43px;
+      padding:8px ;
+      color: rgb(0, 0, 0);
+    }
+    .another p{
+        padding: 12px;
+        font-size: 22px;
+    }
+    .another button{
+        font-size: 20px;
+        padding: 10px;
+        background-color: #bad9f6;
+        color: #027afe;
+        border: 2px solid #027afe;
+        border-radius: 10px;
+    }
+    .another button:hover{
+        background-color:#002348 ;
+    }
+    </style>
+</head>
+<body>
+      <div class="head">
+        <div class="logo"><img src="./logo.png" alt=""></div>
+        <div class="right-side">
+            <ul>
+                <li><a href="">Overview</a></li>
+                <li><a href="">Why Cats?</a></li>
+                <li><a href="">Diet</a></li>
+                <li><a href="" class="btn">Adopt Meaow</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="hero">
+      <div class="another">
+          <h1>Cats Make Life Better</h1>
+        <p>The key to a happy life is having cat</p>
+        <button>Adopt Meow</button>
+      </div>
+    </div>
+</body>
+</html>
